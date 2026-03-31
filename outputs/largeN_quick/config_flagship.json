@@ -1,0 +1,76 @@
+{
+  "basis": {
+    "K": 12,
+    "domain_length": 1.0,
+    "boundary_condition": "dirichlet"
+  },
+  "generator": {
+    "nu": 0.05,
+    "kappa": 0.1
+  },
+  "time_grid": {
+    "T": 0.5,
+    "dt": 0.02,
+    "num_steps": 25
+  },
+  "kernels": {
+    "drift_family": "gaussian",
+    "drift_parameters": {
+      "bandwidth": 0.2,
+      "amplitude": 1.0
+    },
+    "diffusion_family": "constant",
+    "diffusion_parameters": {
+      "value": 0.3
+    }
+  },
+  "interactions": {
+    "drift_family": "saturated_tanh",
+    "diffusion_family": "saturated_tanh",
+    "diffusion_output": "diagonal",
+    "drift_amplitude": 0.8,
+    "drift_scale": 1.0,
+    "drift_pair_scale": 1.0,
+    "diffusion_floor": 0.15,
+    "diffusion_amplitude": 0.4,
+    "diffusion_scale": 1.0,
+    "diffusion_pair_scale": 1.0,
+    "mode_decay_rate": 0.05
+  },
+  "graph_discretization": {
+    "label_grid_size_M": 32,
+    "quadrature_rule": "uniform"
+  },
+  "particle_system": {
+    "N_list": [
+      256,
+      512,
+      1024
+    ],
+    "number_of_replicas_R": 6,
+    "number_of_outer_trials_S": 2
+  },
+  "independent_process": {
+    "picard_max_iterations": 8,
+    "picard_tolerance": 0.0005
+  },
+  "observables": {
+    "track_path_functionals": true,
+    "include_fixed_time_empirical": true,
+    "include_probability_curves": true
+  },
+  "diagnostics": {
+    "fixed_diagnostic_times": [
+      0.1,
+      0.3,
+      0.5
+    ],
+    "output_directory": "outputs/largeN_quick",
+    "artifacts_directory": "outputs/largeN_quick/artifacts"
+  },
+  "random_seeds": {
+    "global": 1234,
+    "particle_system": 2345,
+    "independent_process": 3456
+  }
+}

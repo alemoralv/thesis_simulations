@@ -1,0 +1,120 @@
+{
+  "n_values": [
+    4
+  ],
+  "outer_trials": 1,
+  "epsilons": [
+    0.2
+  ],
+  "by_n": [
+    {
+      "n_particles": 4,
+      "trial_results": [
+        {
+          "n_particles": 4,
+          "trial_index": 0,
+          "seeds": {
+            "trial_seed": 5489651909017134527,
+            "particle_seed": 7854599029285543144,
+            "independent_seed": 4306484060486657357,
+            "initial_seed": 16595843594904315439
+          },
+          "pathspace": {
+            "test_names": [
+              "phi_terminal_mean",
+              "phi_time_integral_mean",
+              "phi_sup_norm_mean",
+              "phi_int_energy"
+            ],
+            "discrepancies": [
+              0.08259249030153941,
+              0.011756360628727251,
+              0.01587784857741016,
+              0.00026213908439999805
+            ],
+            "max_discrepancy": 0.08259249030153941,
+            "mean_abs_discrepancy": 0.027622209648019203
+          },
+          "fixed_time": [
+            {
+              "time": 0.1,
+              "test_names": [
+                "varphi_modal_mean",
+                "varphi_abs_modal_mean",
+                "varphi_energy"
+              ],
+              "discrepancies": [
+                0.11511943736241502,
+                0.012827768508969883,
+                0.007312466483796402
+              ],
+              "max_discrepancy": 0.11511943736241502,
+              "mean_abs_discrepancy": 0.045086557451727106
+            },
+            {
+              "time": 0.2,
+              "test_names": [
+                "varphi_modal_mean",
+                "varphi_abs_modal_mean",
+                "varphi_energy"
+              ],
+              "discrepancies": [
+                0.10930482050023392,
+                0.002133320652505599,
+                0.01129187519811136
+              ],
+              "max_discrepancy": 0.10930482050023392,
+              "mean_abs_discrepancy": 0.04091000545028362
+            }
+          ],
+          "picard_converged": true,
+          "picard_iterations": 3,
+          "picard_final_delta": 0.0
+        }
+      ],
+      "pathspace_samples": [
+        0.08259249030153941
+      ],
+      "fixed_time_samples": {
+        "0.1": [
+          0.11511943736241502
+        ],
+        "0.2": [
+          0.10930482050023392
+        ]
+      },
+      "pathspace_probability_curve": [
+        {
+          "epsilon": 0.2,
+          "estimate": 0.0,
+          "exceedance_count": 0,
+          "sample_count": 1
+        }
+      ],
+      "fixed_time_probability_curves": [
+        {
+          "time": 0.1,
+          "estimates": [
+            {
+              "epsilon": 0.2,
+              "estimate": 0.0,
+              "exceedance_count": 0,
+              "sample_count": 1
+            }
+          ]
+        },
+        {
+          "time": 0.2,
+          "estimates": [
+            {
+              "epsilon": 0.2,
+              "estimate": 0.0,
+              "exceedance_count": 0,
+              "sample_count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

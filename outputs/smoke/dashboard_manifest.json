@@ -1,0 +1,12 @@
+{
+  "config_path": "config_flagship.json",
+  "study_path": "convergence_study.json",
+  "particle_by_n": {
+    "4": "particle_n4.json"
+  },
+  "limit_by_n": {
+    "4": "limit_n4.json"
+  },
+  "theorem_reference": "Theorem (mean-field weak convergence proxy, model spec Section 7).",
+  "corollary_reference": "Corollary (convergence in probability across N, model spec Section 7)."
+}
