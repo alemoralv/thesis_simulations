@@ -1,5 +1,12 @@
 # Task Tracker
 
+## 2026-04-08
+
+- [x] Expand README with richer setup and workflow documentation.
+  - Add installation guidance for base, dev, and visualization extras.
+  - Document the artifact-generation pipeline, dashboard launch flow, and output files.
+  - Add repository layout, testing commands, and documentation map sections.
+
 ## 2026-03-31
 
 - [x] Add end-to-end visualization artifact runner and run commands.

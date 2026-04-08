@@ -1,0 +1,16 @@
+{
+  "config_path": "config_flagship.json",
+  "study_path": "convergence_study.json",
+  "particle_by_n": {
+    "256": "particle_n256.json",
+    "512": "particle_n512.json",
+    "1024": "particle_n1024.json"
+  },
+  "limit_by_n": {
+    "256": "limit_n256.json",
+    "512": "limit_n512.json",
+    "1024": "limit_n1024.json"
+  },
+  "theorem_reference": "Theorem (mean-field weak convergence proxy, model spec Section 7).",
+  "corollary_reference": "Corollary (convergence in probability across N, model spec Section 7)."
+}
